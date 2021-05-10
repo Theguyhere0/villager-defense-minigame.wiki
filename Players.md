@@ -27,12 +27,12 @@ Gift kits are kits that deliver items or benefits once per respawn or per game. 
 **Description:** Start with a knockback V stick every respawn. A decent way to avoid taking damage. Very fun on maps with voids, but you don't earn gems from monsters that fall into the void.
 
 ### Farmer
-[[/images/farmer.png | Farmer Kit Icon]]<br
+[[/images/farmer.png | Farmer Kit Icon]]<br>
 **Cost:** Free<br>
 **Description:** Start with 5 carrots every respawn. Food can be a considerable cost early on, so this can free up gems to buy other items early game.
 
 ### Soldier
-[[/images/soldier.png | Soldier Kit Icon]]<br
+[[/images/soldier.png | Soldier Kit Icon]]<br>
 **Cost:** 250 Crystals<br>
 **Description:** Start with a stone sword every respawn. A stone sword does more damage and lasts longer than a wooden sword, giving the player more time to save up gems for more desirable weapons or other items.
 
@@ -56,7 +56,8 @@ Gift kits are kits that deliver items or benefits once per respawn or per game. 
 **Cost:**
   - __Level 1__: 750 Crystals
   - __Level 2__: 1750 Crystals
-  - __Level 3__: 4500 Crystals<br>
+  - __Level 3__: 4500 Crystals
+
 **Description:**
   - __Level 1__: Start with 1 wolf spawn every respawn. Wolves are great pets that can aid in the fight against monsters. Super powerful early on and very useful against skeletons.
   - __Level 2__: Start with 2 wolf spawns every respawn. Double the wolves mean double the attack power!
@@ -67,7 +68,8 @@ Gift kits are kits that deliver items or benefits once per respawn or per game. 
 **Cost:**
   - __Level 1__: 750 Crystals
   - __Level 2__: 2000 Crystals
-  - __Level 3__: 4000 Crystals<br>
+  - __Level 3__: 4000 Crystals
+
 **Description:**
   - __Level 1__: Start with a sharpness III netherite hoe every respawn. This weapon does 1 less damage than a wooden sword, but the attack speed is incredibly fast and lasts far longer than a wooden sword.
   - __Level 2__: Start with a sharpness V netherite hoe every respawn. This weapon does the same damage as a wooden sword, but the attack speed is incredibly fast and lasts far longer than a wooden sword.
@@ -86,7 +88,8 @@ Ability kits are kits that have a special ability that can be used during the ga
 **Cost:**
   - __Level 1__: 3500 Crystals
   - __Level 2__: 8000 Crystals
-  - __Level 3__: 12000 Crystals<br>
+  - __Level 3__: 12000 Crystals
+
 **Description:**
   - __Level 1__: At level 10, the ability shoots fireballs with a 1.5 yield and has a cooldown of 10.9 seconds.
   - __Level 2__: At level 20, the ability shoots fireballs with a 2 yield and has a cooldown of 8.1 seconds.
@@ -97,7 +100,8 @@ Ability kits are kits that have a special ability that can be used during the ga
 **Cost:**
   - __Level 1__: 4000 Crystals
   - __Level 2__: 8000 Crystals
-  - __Level 3__: 13000 Crystals<br>
+  - __Level 3__: 13000 Crystals
+
 **Description:**
   - __Level 1__: At level 10, the ability gives the player and their pets invisibility and stun for 6.9 seconds and has a cooldown of 43.9 seconds.
   - __Level 2__: At level 20, the ability gives the player and their pets invisibility and stun for 13.3 seconds and has a cooldown of 41.1 seconds.
@@ -108,7 +112,8 @@ Ability kits are kits that have a special ability that can be used during the ga
 **Cost:**
   - __Level 1__: 4000 Crystals
   - __Level 2__: 8500 Crystals
-  - __Level 3__: 13000 Crystals<br>
+  - __Level 3__: 13000 Crystals
+
 **Description:**
   - __Level 1__: At level 10, the ability gives the player absorption I for 13.5 seconds and has a cooldown of 43.9 seconds. All allies within 3 blocks also receives the effect for 60% of the duration.
   - __Level 2__: At level 20, the ability gives the player absorption II for 21.5 seconds and has a cooldown of 41.1 seconds. All allies within 4 blocks also receives the effect for 60% of the duration.
@@ -119,7 +124,8 @@ Ability kits are kits that have a special ability that can be used during the ga
 **Cost:**
   - __Level 1__: 5000 Crystals
   - __Level 2__: 9000 Crystals
-  - __Level 3__: 14000 Crystals<br>
+  - __Level 3__: 14000 Crystals
+
 **Description:**
   - __Level 1__: At level 10, the ability gives the player strength I for 13.5 seconds and has a cooldown of 43.9 seconds. All allies within 3 blocks also receives the effect for 60% of the duration.
   - __Level 2__: At level 20, the ability gives the player strength II for 21.5 seconds and has a cooldown of 41.1 seconds. All allies within 4 blocks also receives the effect for 60% of the duration.
@@ -130,7 +136,8 @@ Ability kits are kits that have a special ability that can be used during the ga
 **Cost:**
   - __Level 1__: 4500 Crystals
   - __Level 2__: 8500 Crystals
-  - __Level 3__: 13000 Crystals<br>
+  - __Level 3__: 13000 Crystals
+
 **Description:**
   - __Level 1__: At level 10, the ability gives the player resistance I for 13.5 seconds and has a cooldown of 43.9 seconds. All allies within 3 blocks also receives the effect for 60% of the duration.
   - __Level 2__: At level 20, the ability gives the player resistance II for 21.5 seconds and has a cooldown of 41.1 seconds. All allies within 4 blocks also receives the effect for 60% of the duration.
@@ -141,7 +148,8 @@ Ability kits are kits that have a special ability that can be used during the ga
 **Cost:**
   - __Level 1__: 5000 Crystals
   - __Level 2__: 9000 Crystals
-  - __Level 3__: 14000 Crystals<br>
+  - __Level 3__: 14000 Crystals
+
 **Description:**
   - __Level 1__: At level 10, the ability gives the player regeneration I for 13.5 seconds and has a cooldown of 43.9 seconds. All allies within 3 blocks also receives the effect for 60% of the duration.
   - __Level 2__: At level 20, the ability gives the player regeneration II for 21.5 seconds and has a cooldown of 41.1 seconds. All allies within 4 blocks also receives the effect for 60% of the duration.
@@ -152,7 +160,8 @@ Ability kits are kits that have a special ability that can be used during the ga
 **Cost:**
   - __Level 1__: 4000 Crystals
   - __Level 2__: 8000 Crystals
-  - __Level 3__: 13000 Crystals<br>
+  - __Level 3__: 13000 Crystals
+
 **Description:**
   - __Level 1__: At level 10, the ability gives all monsters within 4 blocks slowness I for 13.5 seconds and has a cooldown of 28.9 seconds.
   - __Level 2__: At level 20, the ability gives all monsters within 5 blocks slowness II for 21.5 seconds and has a cooldown of 26.1 seconds.
@@ -163,7 +172,8 @@ Ability kits are kits that have a special ability that can be used during the ga
 **Cost:**
   - __Level 1__: 3000 Crystals
   - __Level 2__: 7000 Crystals
-  - __Level 3__: 11000 Crystals<br>
+  - __Level 3__: 11000 Crystals
+
 **Description:**
   - __Level 1__: At level 10, the ability gives the player haste I for 13.5 seconds and has a cooldown of 43.9 seconds. All allies within 3 blocks also receives the effect for 60% of the duration.
   - __Level 2__: At level 20, the ability gives the player haste II for 21.5 seconds and has a cooldown of 41.1 seconds. All allies within 4 blocks also receives the effect for 60% of the duration.
@@ -174,7 +184,8 @@ Ability kits are kits that have a special ability that can be used during the ga
 **Cost:**
   - __Level 1__: 4000 Crystals
   - __Level 2__: 8000 Crystals
-  - __Level 3__: 12000 Crystals<br>
+  - __Level 3__: 12000 Crystals
+
 **Description:**
   - __Level 1__: At level 10, the ability gives the player speed I for 13.5 seconds and has a cooldown of 43.9 seconds. All allies within 3 blocks also receives the effect for 60% of the duration.
   - __Level 2__: At level 20, the ability gives the player speed II for 21.5 seconds and has a cooldown of 41.1 seconds. All allies within 4 blocks also receives the effect for 60% of the duration.
@@ -208,6 +219,7 @@ Effect kits are kits that grant a permanent special effect during the game. Thes
 **Cost:**
   - __Level 1__: 5000 Crystals
   - __Level 2__: 8000 Crystals
+
 **Description:**
   - __Level 1__: Receive a permanent extra heart for the duration of the game.
   - __Level 2__: Receive two permanent extra hearts for the duration of the game.

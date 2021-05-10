@@ -9,24 +9,24 @@
   * [Configuration](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Admins#configuration)
   * [Map Design Notes](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Admins#map-design-notes)
   * [Commands and Permissions](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Admins#commands-and-permissions)
-## [Server Setup](https://github.com/Theguyhere0/villager-defense-minigame/wiki/ServerSetup)
-* ### [Lobby](https://github.com/Theguyhere0/villager-defense-minigame/wiki/ServerSetup#lobby)
-* ### [Info Boards](https://github.com/Theguyhere0/villager-defense-minigame/wiki/ServerSetup#info-boards)
-* ### [Leaderboards](https://github.com/Theguyhere0/villager-defense-minigame/wiki/ServerSetup#leaderboards)
-* ### [Arenas](https://github.com/Theguyhere0/villager-defense-minigame/wiki/ServerSetup#arenas)
-  * [Naming](https://github.com/Theguyhere0/villager-defense-minigame/wiki/ServerSetup#naming)
-  * [Portal and Leaderboard](https://github.com/Theguyhere0/villager-defense-minigame/wiki/ServerSetup#portal-and-leaderboard)
-  * [Player Settings](https://github.com/Theguyhere0/villager-defense-minigame/wiki/ServerSetup#player-settings)
-  * [Mob Settings](https://github.com/Theguyhere0/villager-defense-minigame/wiki/ServerSetup#mob-settings)
-  * [Shop Settings](https://github.com/Theguyhere0/villager-defense-minigame/wiki/ServerSetup#shop-settings)
-  * [Other Game Settings](https://github.com/Theguyhere0/villager-defense-minigame/wiki/ServerSetup#other-game-settings)
-  * [Closing and Removing](https://github.com/Theguyhere0/villager-defense-minigame/wiki/ServerSetup#closing-and-removing)
-## [Detailed Mechanics](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed Mechanics)
-* ### Kit Details
-  * Gift Kits
-  * Ability Kits
-  * Effect Kits
-* ### Shop Details
-* ### Gems and Experience
-* ### Mobs and Difficulty
-* ### Crystal Reward Algorithm
+## [Server Setup](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Server-Setup)
+* ### [Lobby](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Server-Setup#lobby)
+* ### [Info Boards](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Server-Setup#info-boards)
+* ### [Leaderboards](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Server-Setup#leaderboards)
+* ### [Arenas](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Server-Setup#arenas)
+  * [Naming](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Server-Setup#naming)
+  * [Portal and Leaderboard](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Server-Setup#portal-and-leaderboard)
+  * [Player Settings](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Server-Setup#player-settings)
+  * [Mob Settings](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Server-Setup#mob-settings)
+  * [Shop Settings](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Server-Setup#shop-settings)
+  * [Other Game Settings](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Server-Setup#other-game-settings)
+  * [Closing and Removing](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Server-Setup#closing-and-removing)
+## [Detailed Mechanics](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics)
+* ### [Kit Details](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#kit-details)
+  * [Gift Kits](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#gift-kits)
+  * [Ability Kits](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#ability-kits)
+  * [Effect Kits](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#effect-kits)
+* ### [Shop Details](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#shop-details)
+* ### [Gems and Experience](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#gems-and-experience)
+* ### [Mobs and Difficulty](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#mobs-and-difficulty)
+* ### [Crystal Reward Algorithm](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#crystal-reward-algorithm)
