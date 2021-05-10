@@ -1,8 +1,11 @@
-[[/images/villager_defense_thumbnail_small.png | Villager Defense Thumbnail]]<br>
+[[/images/villager_defense_thumbnail.png | Villager Defense Thumbnail]]
+
 # Welcome to Villager Defense!
-Villager Defense is a Minecraft plugin that adds a whole new dimension (not literal dimension) to Vanilla survival gameplay based completely on cobblestone!
+Villager Defense is a Minecraft server plugin that adds a fun PvE cooperative minigame! Players enter arenas to fight rounds of monsters, using gems earned from defeating monsters to buy better equipment to fight stronger monsters. All in the name of defending villagers!
 
-A quick background for this plugin: I decided to make this plugin because I got bored during the 2020 Coronavirus pandemic and wanted to practice my Java skills. Dream was also getting popular around this time and I got interested in plugins from his videos. Inspiration for this plugin specifically was based on [SSundee](https://www.youtube.com/user/SSundee)'s obsession with cobblestone.
+### Developer's note
+This plugin was both an exercise of my Java/developing skills as well as a tribute to my favorite minigame from the past. Villager Defense was a minigame that I loved to play on Minecade, but it has since been discontinued. Now that I've learned how to make plugins, I decided to implement a modern version of this minigame, trying to keep some aspects similar to the original minigame as homage to the original inspiration. Maybe some of you might have know or have played this minigame. For the veterans, here's something to remember the golden age of Minecraft by. To the new players, here's a taste of our nostalgia.
 
-### A Brief Overview
-This plugin offers new resources (all of them compressed cobblestone, just in different tiers), tools & armor based on these resources, crafting recipes to obtain them, custom enchants for the new items, and changes to mobs to balance the gameplay (items get very OP). For more info, read further into this wiki!
+Enjoy.
+
+~ Theguyhere
