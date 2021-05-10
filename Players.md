@@ -80,7 +80,7 @@ Gift kits are kits that deliver items or benefits once per respawn or per game. 
 **Cost:** 6000 Crystals<br>
 **Description:** Join as a player in any non-maxed game. If you're spectating a game and you want to play for yourself, you can join by using `/vd select` as a spectator as long as the player cap for the arena is not hit. You'll spawn as if you had no kit.
 
-### Ability Kits
+## Ability Kits
 Ability kits are kits that have a special ability that can be used during the game. These kits are typically the most expensive as they can become incredibly powerful. Each kit gives the player an item every respawn to use the ability. The strength of the ability depends on the experience levels the player has. Level 1 kits cap out at 10 levels, level 2 kits cap out at 20 levels, and level 3 kits cap out at 30 levels. Below is a list of kits and their descriptions:
 
 ### Mage
@@ -191,7 +191,7 @@ Ability kits are kits that have a special ability that can be used during the ga
   - __Level 2__: At level 20, the ability gives the player speed II for 21.5 seconds and has a cooldown of 41.1 seconds. All allies within 4 blocks also receives the effect for 60% of the duration.
   - __Level 3__: At level 30, the ability gives the player speed III for 30 seconds and has a cooldown of 34.8 seconds. All allies within 5 blocks also receives the effect for 60% of the duration.
 
-### Effect Kits
+## Effect Kits
 Effect kits are kits that grant a permanent special effect during the game. These kits are typically moderately priced, providing good bonuses that don't take forever to earn. Below is a list of kits and their descriptions:
 
 ### Blacksmith

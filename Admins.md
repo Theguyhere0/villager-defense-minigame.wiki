@@ -2,6 +2,13 @@ This page is meant to be a guide for admins implementing this plugin on their se
 # Installation
 Go [**here**](https://www.spigotmc.org/resources/villager-defense.90055/) or check the repository releases to download the jar file for the plugin.
 Once the server has been started at least once and the "plugins" folder has been created, simply add the jar file into the folder, restart the server, and let all the files generate. As simple as that!
+## Dependencies
+- [**HolographicDisplays**](https://dev.bukkit.org/projects/holographic-displays) (Strictly dependent for this plugin)
+- A world management plugin (ex. [**Multiverse-Core**](https://dev.bukkit.org/projects/multiverse-core))
+- A plugin to generate clean void worlds (ex. [**CleanroomGenerator**](https://dev.bukkit.org/projects/cleanroomgenerator))
+- A plugin to manage region settings (ex. [**WorldGuard**](https://dev.bukkit.org/projects/worldguard))
+- [**WorldEdit**](https://dev.bukkit.org/projects/worldedit) (Strict dependency of WorldGuard, recommended for map creation)
+- [**GrassAttack**](https://www.spigotmc.org/resources/grassattack.73674/) (Recommended to attack through grass)
 # Admin Panel
 # Configuration
 # Map Design Notes
