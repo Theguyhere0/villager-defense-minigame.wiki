@@ -9,7 +9,7 @@
   * [Configuration](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Admins#configuration)
   * [Map Design Notes](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Admins#map-design-notes)
   * [Commands and Permissions](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Admins#commands-and-permissions)
-## Server Setup
+## [Server Setup](https://github.com/Theguyhere0/villager-defense-minigame/wiki/ServerSetup)
 * ### Lobby
 * ### Info Boards
 * ### Leaderboards
@@ -21,7 +21,7 @@
   * Shop Settings
   * Other Game Settings
   * Closing and Removing
-## Detailed Mechanics
+## [Detailed Mechanics](https://github.com/Theguyhere0/villager-defense-minigame/wiki/DetailedMechanics)
 * ### Kit Details
   * Gift Kits
   * Ability Kits

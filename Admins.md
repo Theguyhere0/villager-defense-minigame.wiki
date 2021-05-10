@@ -1,12 +1,11 @@
-# Admins
 This page is meant to be a guide for admins implementing this plugin on their server.
-## Installation
+# Installation
 Go [**here**](https://www.spigotmc.org/resources/villager-defense.90055/) or check the repository releases to download the jar file for the plugin.
 Once the server has been started at least once and the "plugins" folder has been created, simply add the jar file into the folder, restart the server, and let all the files generate. As simple as that!
-## Admin Panel
-## Configuration
-## Map Design Notes
-## Commands and Permissions
+# Admin Panel
+# Configuration
+# Map Design Notes
+# Commands and Permissions
 Commands in this plugin begin with /vd. There are 7 commands in this plugin, 2 of which require permissions.
 
 **/vd admin**<br>
