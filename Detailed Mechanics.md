@@ -1,3 +1,4 @@
+# Play Statistics
 # Kit Details
 ## Gift Kits
 ## Ability Kits

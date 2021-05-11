@@ -1,6 +1,6 @@
 This page is meant to give players a quick start to understanding how Villager Defense is played. Please check out the commands section to understand how to use commands (there aren't that many). If you want to dive deeper into the inner workings of this plugin, check out the Detailed Mechanics section of this wiki.
 # Basic Gameplay
-## Joining and leaving a game
+## Joining and Leaving a Game
 To join a game as a player, right-click on an arena portal (villager with holograms over their head) that has the status "waiting." You can also join games that are in session as a spectator. Arena portals should have some basic information about the arena, but you can check out all the settings of an arena by left-clicking a portal. To leave a game before it ends, use `/vd leave`. Disconnecting will also make you leave the game and return you to the lobby. Whenever you leave a game, you will earn some crystals depending on the current wave, your kill count, and your gem balance.
 
 When you join a game, you will be prompted with a menu to select a kit to play with. The menu will display all kits allowed in the arena as well the availability of those kits for you. By default, the Orc and Farmer kits are available to everyone as those are free kits. This menu can be reopened during the waiting period by using `/vd select`. You cannot change your kit once the game has started.
@@ -94,6 +94,8 @@ Ability kits are kits that have a special ability that can be used during the ga
   - __Level 1__: At level 10, the ability shoots fireballs with a 1.5 yield and has a cooldown of 10.9 seconds.
   - __Level 2__: At level 20, the ability shoots fireballs with a 2 yield and has a cooldown of 8.1 seconds.
   - __Level 3__: At level 30, the ability shoots fireballs with a 2.5 yield and has a cooldown of 1.8 seconds.
+
+\* For reference, ghast fireballs have a yield of 1.
 
 ### Ninja
 [[/images/ninja.png | Ninja Kit Icon]]<br>

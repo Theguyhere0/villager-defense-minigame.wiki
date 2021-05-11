@@ -22,6 +22,7 @@
   * [Other Game Settings](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Server-Setup#other-game-settings)
   * [Closing and Removing](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Server-Setup#closing-and-removing)
 ## [Detailed Mechanics](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics)
+* ### [Player Statistics](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#player-statistics)
 * ### [Kit Details](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#kit-details)
   * [Gift Kits](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#gift-kits)
   * [Ability Kits](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#ability-kits)
