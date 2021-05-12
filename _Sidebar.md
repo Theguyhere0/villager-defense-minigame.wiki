@@ -30,4 +30,5 @@
 * ### [Shop Details](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#shop-details)
 * ### [Gems and Experience](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#gems-and-experience)
 * ### [Mobs and Difficulty](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#mobs-and-difficulty)
+  * [Game Difficulty Algorithm](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#game-difficulty-algorithm)
 * ### [Crystal Reward Algorithm](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#crystal-reward-algorithm)

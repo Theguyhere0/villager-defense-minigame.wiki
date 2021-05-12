@@ -1,6 +1,6 @@
 # Player Statistics
 Villager Defense keeps track of 5 player statistics that players can compare and compete for the top:
-<br>
+
 **Total Kills** - the sum of all Villager Defense monsters killed by a player in the time that the plugin was active.<br>
 **Top Kills** - the highest number of kills a player achieved in one game.<br>
 **Total Gems** - the sum of all gems a player has collected in the time the plugin was active.<br>
@@ -18,34 +18,41 @@ The general cooldown characteristic equation applies to all kits except the mage
 [[/images/general_cooldown.png | Graph describing cooldown as a function of player level]]
 ### Mage Cooldown
 The cooldown for the mage ability follows `y=13-e^((x-1)/12)` where x is the player level and y is the cooldown time in seconds.
-<br>
+
 [[/images/mage_cooldown.png | Graph describing mage cooldown as a function of player level]]
 ### Siren Cooldown
-The cooldown for the siren ability follows `y=31-e^((x-1)/12)` where x is the player level and y is the cooldown time in seconds.<br>
+The cooldown for the siren ability follows `y=31-e^((x-1)/12)` where x is the player level and y is the cooldown time in seconds.
+
 [[/images/siren_cooldown.png | Graph describing siren cooldown as a function of player level]]
 ### Mage Yield
-The yield of a mage fireball follows `y=1+.05x` where x is the player level and y is the fireball yield. For reference, a ghast fireball has a yield of 1.<br>
+The yield of a mage fireball follows `y=1+.05x` where x is the player level and y is the fireball yield. For reference, a ghast fireball has a yield of 1.
+
 [[/images/mage_yield.png | Graph describing mage fireball yield as a function of player level]]
 ### Ninja Invisibility and Stun
 The invisibility of the ninja kit is special as a traditional invisibility effect would be ineffective with armor on. When invisibility is active, monsters will not target you. If they were targeting you before the effect, they will still target you until they are hit. The stunning effect makes monsters briefly lose their target after you hit them while the ability is active.
 ### Potion Effect Levels
 For all kits that grant potion effects excluding ninja and siren, potion effects are level 1 for player levels 1-10, level 2 for player levels 11-20, and level 3 for player levels 21-30. For the siren kit, slowness is level 1 for player levels 1-10 and level 2 for player levels 11-30. Weakness will only be applied starting at level 21 and will always be level 1. For ninja, invisibility will always be level 1.
 ### General Ability Duration
-The general ability duration characteristic equations apply to all kits except the ninja and siren kits (and of course, the mage kit). The duration follows `y=4+e^((x-1)/4)` for `x<=10`, `y=12+e^((x-11)/4)` for `10<x<=20`, and `y=20.5+e^((x-21)/4)` for `x>20`, where x is the player level and y is the ability duration in seconds. The duration of the effect is reduced to 60% for nearby allies.<br>
+The general ability duration characteristic equations apply to all kits except the ninja and siren kits (and of course, the mage kit). The duration follows `y=4+e^((x-1)/4)` for `x<=10`, `y=12+e^((x-11)/4)` for `10<x<=20`, and `y=20.5+e^((x-21)/4)` for `x>20`, where x is the player level and y is the ability duration in seconds. The duration of the effect is reduced to 60% for nearby allies.
+
 [[/images/general_duration.png | Graph describing ability duration as a function of player level]]
 ### Ninja Ability Duration
-The ninja ability duration follows `y=4+e^((x-1)/8.5)` where x is the player level and y is the ability duration in seconds.<br>
+The ninja ability duration follows `y=4+e^((x-1)/8.5)` where x is the player level and y is the ability duration in seconds.
+
 [[/images/ninja_duration.png | Graph describing ninja ability duration as a function of player level]]
 ### Siren Ability Duration
-The siren ability's slowness duration follows `y=4+e^((x-1)/4)` for `x<=10`, `y=12+e^((x-11)/4)` for `10<x<=20`, and `y=20.5+e^((x-21)/4)` for `x>20` where x is the player level and y is the ability duration in seconds. The siren ability's weakness duration is reduced to 40% of the slowness duration.<br>
+The siren ability's slowness duration follows `y=4+e^((x-1)/4)` for `x<=10`, `y=12+e^((x-11)/4)` for `10<x<=20`, and `y=20.5+e^((x-21)/4)` for `x>20` where x is the player level and y is the ability duration in seconds. The siren ability's weakness duration is reduced to 40% of the slowness duration.
+
 [[/images/siren_duration.png | Graph describing siren ability duration as a function of player level]]
 ### General Ability Range
-The general ability range characteristic equation applies to all kits except the mage, ninja, and siren kits. The range follows `y=2+.1x` where x is the player level and y is the range in blocks.<br>
+The general ability range characteristic equation applies to all kits except the mage, ninja, and siren kits. The range follows `y=2+.1x` where x is the player level and y is the range in blocks.
+
 [[/images/general_range.png | Graph describing ability range as a function of player level]]
 ### Mage and Ninja Ability Range
 The range of these two kits are unlimited.
 ### Siren Ability Range
-The siren ability range follows `y=3+.1x` where x is the player level and y is the range in blocks.<br>
+The siren ability range follows `y=3+.1x` where x is the player level and y is the range in blocks.
+
 [[/images/siren_range.png | Graph describing siren ability range as a function of player level]]
 ## Effect Kits
 ### Merchant
@@ -55,4 +62,12 @@ The vampire kit has a chance of healing half a heart for every hit dealt to mons
 # Shop Details
 # Gems and Experience
 # Mobs and Difficulty
+## Game Difficulty Algorithm
 # Crystal Reward Algorithm
+Crystals are rewarded either when the game ends or when a player leaves a game. Crystals are awarded based on difficulty multiplier, wave, kills, and ending gem balance.
+- +30 crystals per wave completed for a difficulty multiplier of 4
+- +25 crystals per wave completed for a difficulty multiplier of 3
+- +20 crystals per wave completed for a difficulty multiplier of 2
+- +15 crystals per wave completed for a difficulty multiplier of 1
+- +1 crystal per kill
+- +1 crystal per 10 gems in the ending balance, rounded to the nearest integer
