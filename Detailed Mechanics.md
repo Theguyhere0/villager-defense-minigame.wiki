@@ -1,10 +1,10 @@
 # Player Statistics
 Villager Defense keeps track of 5 player statistics that players can compare and compete for the top:
 <br>
-**Total Kills** - the sum of all Villager Defense monsters killed by a player in the time that the plugin was active.
-**Top Kills** - the highest number of kills a player achieved in one game.
-**Total Gems** - the sum of all gems a player has collected in the time the plugin was active.
-**Top Balance** - the greatest gem balance a player achieved in one game.
+**Total Kills** - the sum of all Villager Defense monsters killed by a player in the time that the plugin was active.<br>
+**Top Kills** - the highest number of kills a player achieved in one game.<br>
+**Total Gems** - the sum of all gems a player has collected in the time the plugin was active.<br>
+**Top Balance** - the greatest gem balance a player achieved in one game.<br>
 **Top Wave** - the highest wave a player has ever reached.
 # Kit Details
 This section provides some additional details regarding how certain kits work. For a full list of kits and their general descriptions/costs, head to the [Kits](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Players#kits) section of the [Players](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Players) page.
@@ -13,10 +13,12 @@ This section provides some additional details regarding how certain kits work. F
 The phantom kit has a unique ability, useable only as a spectator. To use this kit, use `/vd select` as a spectator of a qualified arena and choose the phantom kit. You will only be able to access the selection menu if you have the phantom kit available. If the number of active players in an arena has not reached the maximum player cap, this ability allows you to join the arena as an active player. Joining as a phantom will increase the active player count, and by extension will impact dynamic attributes such as mob count, prices, and difficulty.
 ## Ability Kits
 ### General Cooldown
-The general cooldown characteristic equation applies to all kits except the mage and siren kits. The cooldown follows `y=46-e^((x-1)/12)` where x is the player level and y is the cooldown time in seconds.<br>
+The general cooldown characteristic equation applies to all kits except the mage and siren kits. The cooldown follows `y=46-e^((x-1)/12)` where x is the player level and y is the cooldown time in seconds.
+
 [[/images/general_cooldown.png | Graph describing cooldown as a function of player level]]
 ### Mage Cooldown
-The cooldown for the mage ability follows `y=13-e^((x-1)/12)` where x is the player level and y is the cooldown time in seconds.<br>
+The cooldown for the mage ability follows `y=13-e^((x-1)/12)` where x is the player level and y is the cooldown time in seconds.
+<br>
 [[/images/mage_cooldown.png | Graph describing mage cooldown as a function of player level]]
 ### Siren Cooldown
 The cooldown for the siren ability follows `y=31-e^((x-1)/12)` where x is the player level and y is the cooldown time in seconds.<br>
