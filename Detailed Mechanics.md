@@ -67,241 +67,181 @@ If dynamic prices are on for an arena, the prices in the default shops will chan
 ## Shop Generation
 Default shops are randomly generated every game at wave 1, then at subsequent waves that are multiples of 10. Each time the shops regenerate, the shop level increases by 1, although the level stops mattering after level 7. The shop is the same for everyone in the arena, and the purchase of an item by one person will not affect others' ability to purchase that item.
 ### Weapon Shop
-The weapon shop will generate 4 swords, 4 axes, 5 ranged weapons, and 3 ammunition types with the following probabilities and prices:
+The weapon shop will generate 4 swords, 4 axes, 5 ranged weapons/shields, and 3 ammunition types with the following price breakdowns:
 
-**Level 1**
-- __Sword__:
-  - Material:
-    - Wood - 40%, 50 gems
-    - Stone - 40%, 120 gems
-    - Iron - 20%, 250 gems
-  - Unbreaking:
-    - None - 40%
-    - Level 1 - 40%, +25 gems
-    - Level 2 - 20%, +50 gems
-  - Knockback:
-    - None - 70%
-    - Level 1 - 30%, +30 gems
-  - Sweeping:
-    - None - 95%
-    - Level 1 - 5%, +50 gems
-  - Smite:
-    - None - 75%
-    - Level 1 - 15%, +60 gems
-    - Level 2 - 10%, +120 gems
-  - Sharpness:
-    - None - 80%
-    - Level 1 - 10%, +75 gems
-    - Level 2 - 10%, +150 gems
-  - Fire Aspect:
-    - None - 90%
-    - Level 1 - 10%, +100 gems
+**Sword**:
+- Material:
+  - Wood - 50 gems
+  - Stone - 120 gems
+  - Iron - 250 gems
+  - Diamond - 500 gems
+  - Netherite - 700 gems
+- Unbreaking - +25 gems per level
+- Knockback - +30 gems per level
+- Sweeping - +50 gems per level
+- Smite - +60 gems per level
+- Sharpness - +75 gems per level
+- Fire Aspect - +100 gems per level
+- Mending - +250 gems
 
-**Level 2**
-- __Sword__:
-  - Material:
-    - Stone - 40%, 120 gems
-    - Iron - 50%, 250 gems
-    - Diamond - 10%, 500 gems
-  - Unbreaking:
-    - None - 40%
-    - Level 1 - 25%, +25 gems
-    - Level 2 - 25%, +50 gems
-    - Level 3 - 10%, +75 gems
-  - Knockback:
-    - None - 55%
-    - Level 1 - 40%, +30 gems
-    - Level 2 - 5%, +60 gems
-  - Sweeping:
-    - None - 80%
-    - Level 1 - 15%, +50 gems
-    - Level 2 - 5%, +100 gems
-  - Smite:
-    - None - 65%
-    - Level 1 - 15%, +60 gems
-    - Level 2 - 15%, +120 gems
-    - Level 3 - 5%, +180 gems
-  - Sharpness:
-    - None - 70%
-    - Level 1 - 15%, +75 gems
-    - Level 2 - 10%, +150 gems
-    - Level 3 - 5%, +225 gems
-  - Fire Aspect:
-    - None - 80%
-    - Level 1 - 15%, +100 gems
-    - Level 2 - 5%, +200 gems
+**Axe**:
+- Material:
+  - Wood - 40 gems
+  - Stone - 100 gems
+  - Iron - 220 gems
+  - Diamond - 480 gems
+  - Netherite - 700 gems
+- Unbreaking - +25 gems per level
+- Smite - +60 gems per level
+- Sharpness - +75 gems per level
+- Fire Aspect - +100 gems per level
+- Mending - +250 gems
 
-**Level 3**
-- __Sword__:
-  - Material:
-    - Iron - 50%, 250 gems
-    - Diamond - 35%, 500 gems
-    - Netherite - 15%, 700 gems
-  - Unbreaking:
-    - None - 30%
-    - Level 1 - 10%, +25 gems
-    - Level 2 - 40%, +50 gems
-    - Level 3 - 20%, +75 gems
-  - Knockback:
-    - None - 50%
-    - Level 1 - 30%, +30 gems
-    - Level 2 - 20%, +60 gems
-  - Sweeping:
-    - None - 70%
-    - Level 1 - 20%, +50 gems
-    - Level 2 - 10%, +100 gems
-  - Smite:
-    - None - 65%
-    - Level 1 - 5%, +60 gems
-    - Level 2 - 15%, +120 gems
-    - Level 3 - 15%, +180 gems
-  - Sharpness:
-    - None - 65%
-    - Level 1 - 5%, +75 gems
-    - Level 2 - 15%, +150 gems
-    - Level 3 - 15%, +225 gems
-  - Fire Aspect:
-    - None - 75%
-    - Level 1 - 15%, +100 gems
-    - Level 2 - 10%, +200 gems
-  - Mending - 5%, +250 gems
+**Bow**:
+- Base: 150 gems
+- Unbreaking - +25 gems per level
+- Punch - +30 gems per level
+- Power - +75 gems per level
+- Flame - +100 gems per level
+- Infinity - +400 gems
+- Mending - +250 gems
 
-**Level 4**
-- __Sword__:
-  - Material:
-    - Iron - 10%, 250 gems
-    - Diamond - 65%, 500 gems
-    - Netherite - 25%, 700 gems
-  - Unbreaking:
-    - None - 10%
-    - Level 1 - 5%, +25 gems
-    - Level 2 - 55%, +50 gems
-    - Level 3 - 30%, +75 gems
-  - Knockback:
-    - None - 45%
-    - Level 1 - 25%, +30 gems
-    - Level 2 - 25%, +60 gems
-    - Level 3 - 5%, +90 gems
-  - Sweeping:
-    - None - 60%
-    - Level 1 - 15%, +50 gems
-    - Level 2 - 15%, +100 gems
-    - Level 3 - 10%, +150 gems
-  - Smite:
-    - None - 60%
-    - Level 2 - 10%, +120 gems
-    - Level 3 - 20%, +180 gems
-    - Level 4 - 10%, +240 gems
-  - Sharpness:
-    - None - 60%
-    - Level 2 - 10%, +150 gems
-    - Level 3 - 20%, +225 gems
-    - Level 4 - 10%, +300 gems
-  - Fire Aspect:
-    - None - 70%
-    - Level 1 - 10%, +100 gems
-    - Level 2 - 15%, +200 gems
-    - Level 3 - 5%, +300 gems
-  - Mending - 10%, +250 gems
+**Crossbow**:
+- Base: 300 gems
+- Unbreaking - +25 gems per level
+- Quick Charge - +60 gems per level
+- Piercing - +50 gems per level
+- Multishot - +120 gems
+- Mending - +250 gems
 
-**Level 5**
-- __Sword__:
-  - Material:
-    - Diamond - 30%, 500 gems
-    - Netherite - 70%, 700 gems
-  - Unbreaking:
-    - None - 20%
-    - Level 2 - 40%, +50 gems
-    - Level 3 - 40%, +75 gems
-  - Knockback:
-    - None - 40%
-    - Level 1 - 10%, +30 gems
-    - Level 2 - 35%, +60 gems
-    - Level 3 - 15%, +90 gems
-  - Sweeping:
-    - None - 55%
-    - Level 1 - 5%, +50 gems
-    - Level 2 - 20%, +100 gems
-    - Level 3 - 20%, +150 gems
-  - Smite:
-    - None - 55%
-    - Level 3 - 20%, +180 gems
-    - Level 4 - 15%, +240 gems
-    - Level 5 - 10%, +300 gems
-  - Sharpness:
-    - None - 55%
-    - Level 3 - 20%, +225 gems
-    - Level 4 - 15%, +300 gems
-    - Level 5 - 10%, +375 gems
-  - Fire Aspect:
-    - None - 65%
-    - Level 1 - 5%, +100 gems
-    - Level 2 - 20%, +200 gems
-    - Level 3 - 10%, +300 gems
-  - Mending - 15%, +250 gems
+**Trident**:
+- Base: 700 gems
+- Unbreaking - +25 gems per level
+- Loyalty - +100 gems per level
+- Knockback - +30 gems per level
+- Smite - +60 gems per level
+- Sharpness - +75 gems per level
+- Fire Aspect - +100 gems per level
+- Mending - +250 gems
 
-**Level 6**
-- __Sword__:
-  - Material: Netherite - 700 gems
-  - Unbreaking:
-    - None - 40%
-    - Level 3 - 60%, +75 gems
-  - Knockback:
-    - None - 45%
-    - Level 2 - 40%, +60 gems
-    - Level 3 - 15%, +90 gems
-  - Sweeping:
-    - None - 55%
-    - Level 2 - 10%, +100 gems
-    - Level 3 - 25%, +150 gems
-    - Level 4 - 10%, +200 gems
-  - Smite:
-    - None - 50%
-    - Level 3 - 10%, +180 gems
-    - Level 4 - 20%, +240 gems
-    - Level 5 - 20%, +300 gems
-  - Sharpness:
-    - None - 50%
-    - Level 3 - 10%, +225 gems
-    - Level 4 - 20%, +300 gems
-    - Level 5 - 20%, +375 gems
-  - Fire Aspect:
-    - None - 65%
-    - Level 2 - 20%, +200 gems
-    - Level 3 - 15%, +300 gems
-  - Mending - 20%, +250 gems
+**Shield**:
+- Base: 500 gems
+- Unbreaking - +100 gems per level
+- Mending - +400 gems
 
-**Level 7+**
-- __Sword__:
-  - Material: Netherite - 700 gems
-  - Unbreaking:
-    - None - 40%
-    - Level 3 - 60%, +75 gems
-  - Knockback:
-    - None - 40%
-    - Level 2 - 20%, +60 gems
-    - Level 3 - 40%, +90 gems
-  - Sweeping:
-    - None - 50%
-    - Level 2 - 5%, +100 gems
-    - Level 3 - 30%, +150 gems
-    - Level 4 - 15%, +200 gems
-  - Smite:
-    - None - 50%
-    - Level 4 - 25%, +240 gems
-    - Level 5 - 25%, +300 gems
-  - Sharpness:
-    - None - 50%
-    - Level 4 - 20%, +300 gems
-    - Level 5 - 30%, +375 gems
-  - Fire Aspect:
-    - None - 70%
-    - Level 2 - 10%, +200 gems
-    - Level 3 - 20%, +300 gems
-  - Mending - 25%, +250 gems
+**Arrows**:
+- Normal x16 - 45 gems
+- Spectral x8 - 30 gems
+- Slowness 1 x8 - 50 gems
+- Damage 1 x8 - 70 gems
+- Weakness 1 x8 - 50 gems
+- Poison 1 x8 - 40 gems
+- Slowness 2 x8 - 125 gems
+- Damage 2 x8 - 175 gems
+- Weakness 2 x8 - 125 gems
+- Poison 2 x8 - 100 gems
 
+**Rockets**:
+- Normal x4 - 50 gems
+- Super x4 - 100 gems
 ### Armor Shop
+The armor shop will generate 4 helmets, 4 chestplates, 5 leggings, and 4 boots with the following price breakdowns:
+
+**Helmet**:
+- Material:
+  - Leather - 55 gems
+  - Chainmail - 140 gems
+  - Iron - 160 gems
+  - Diamond - 300 gems
+  - Netherite - 375 gems
+- Unbreaking - +25 gems per level
+- Thorns - +45 gems per level
+- Protection - +75 gems per level
+- Projectile Protection - +50 gems per level
+- Blast Protection - +35 gems per level
+- Fire Protection - +25 gems per level
+- Mending - +250 gems
+
+**Chestplate**:
+- Material:
+  - Leather - 200 gems
+  - Chainmail - 320 gems
+  - Iron - 420 gems
+  - Diamond - 550 gems
+  - Netherite - 650 gems
+- Unbreaking - +25 gems per level
+- Thorns - +45 gems per level
+- Protection - +75 gems per level
+- Projectile Protection - +50 gems per level
+- Blast Protection - +35 gems per level
+- Fire Protection - +25 gems per level
+- Mending - +250 gems
+
+**Leggings**:
+- Material:
+  - Leather - 120 gems
+  - Chainmail - 250 gems
+  - Iron - 350 gems
+  - Diamond - 400 gems
+  - Netherite - 475 gems
+- Unbreaking - +25 gems per level
+- Thorns - +45 gems per level
+- Protection - +75 gems per level
+- Projectile Protection - +50 gems per level
+- Blast Protection - +35 gems per level
+- Fire Protection - +25 gems per level
+- Mending - +250 gems
+
+**Boots**:
+- Material:
+  - Leather - 45 gems
+  - Chainmail - 60 gems
+  - Iron - 120 gems
+  - Diamond - 275 gems
+  - Netherite - 325 gems
+- Unbreaking - +25 gems per level
+- Thorns - +45 gems per level
+- Protection - +75 gems per level
+- Projectile Protection - +50 gems per level
+- Blast Protection - +35 gems per level
+- Fire Protection - +25 gems per level
+- Mending - +250 gems
 ### Consumables Shop
+The consumables shop will generate 4 food items and 4 other consumable types with the following price breakdowns:
+
+**Food**:
+- Beetroot x5 - 25 gems
+- Carrots x4 - 35 gems
+- Bread x3 - 45 gems
+- Mutton x2 - 40 gems
+- Steak - 50 gems
+- Golden Carrot - 80 gems
+- Golden Apple - 120 gems
+- Enchanted Golden Apple - 300 gems
+
+**Potions**:
+- Health 1 - 50 gems
+- Health 2 - 120 gems
+- Health 2 (Lingering) - 200 gems
+- Strength 1 - 150 gems
+- Strength 2 - 400 gems
+- Regeneration 1 - 175 gems
+- Regeneration 2 - 450 gems
+- Speed 1 - 125 gems
+- Speed 2 - 350 gems
+
+**Care Packages**:
+- Small - 200 gems
+- Medium - 500 gems
+- Large - 1200 gems
+- Extra Large - 3000 gems
+
+**Others**:
+- Totem - 1000 gems
+- Wolf Egg - 250 gems
+- Golem Egg - 500 gems
+- Experience Bottle - 75 gems
+
 # Gems and Experience
 ## Gem Algorithm
 ## Experience
@@ -309,7 +249,6 @@ The weapon shop will generate 4 swords, 4 axes, 5 ranged weapons, and 3 ammuniti
 ## Game Difficulty Algorithm
 ## Dynamic Difficulty
 ## Dynamic Mob Count
-## Mob Spawning Details
 # Crystal Reward Algorithm
 Crystals are rewarded either when the game ends or when a player leaves a game. Crystals are awarded based on difficulty multiplier, wave, kills, and ending gem balance.
 - +30 crystals per wave completed for a difficulty multiplier of 4

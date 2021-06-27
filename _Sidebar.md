@@ -37,5 +37,4 @@
   * [Game Difficulty Algorithm](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#game-difficulty-algorithm)
   * [Dynamic Difficulty](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#dynamic-difficulty)
   * [Dynamic Mob Count](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#dynamic-mob-count)
-  * [Mob Spawning Details](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#mob-spawning-details)
 * ### [Crystal Reward Algorithm](https://github.com/Theguyhere0/villager-defense-minigame/wiki/Detailed-Mechanics#crystal-reward-algorithm)
