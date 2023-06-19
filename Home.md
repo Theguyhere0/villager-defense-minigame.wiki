@@ -9,3 +9,5 @@ This plugin was both an exercise of my Java/developing skills as well as a tribu
 Enjoy.
 
 ~ Theguyhere
+
+# WARNING, WIKI IS OUTDATED, WILL UPDATE SOON
